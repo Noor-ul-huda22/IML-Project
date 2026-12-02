@@ -26,4 +26,4 @@ Project Files:
   
 Goal:
 
-The goal is to use visitor behaviour to predict the possibility of a purchase.# IML-Project
+The goal is to use visitor behaviour to predict the possibility of a purchase.
